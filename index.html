@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IDE Comparison | Claude Opus 4.5 & Apache Superset</title>
+    <meta name="description"
+        content="Сравнительный анализ IDE агентного типа для инжиниринга Apache Superset с Claude Opus 4.5">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="bg-gradient"></div>
+    <div class="bg-particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">IDE Selector</span>
+                <span class="logo-badge">2026</span>
+            </div>
+            <div class="nav-links">
+                <a href="#overview" class="nav-link active">Обзор</a>
+                <a href="#comparison" class="nav-link">Сравнение</a>
+                <a href="#practical" class="nav-link">Практика</a>
+                <a href="#recommendation" class="nav-link">Итоги</a>
+                <a href="#compatibility" class="nav-link">Совместимость</a>
+                <a href="#prompts" class="nav-link">Промпты</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="pulse"></span>
+                Q1 2026 • Solution Architect • Concept & Prototype Edition
+            </div>
+            <h1 class="hero-title">
+                Выбор оптимальной <span class="gradient-text">AI-IDE</span> для<br>
+                Apache Superset
+            </h1>
+            <p class="hero-subtitle">
+                Исчерпывающий анализ пяти ведущих сред разработки агентного типа
+                в контексте интеграции Claude Opus 4.5 и разработки SCM-решений
+            </p>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <div class="stat-value">6</div>
+                    <div class="stat-label">IDE ПЛАТФОРМ</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">10</div>
+                    <div class="stat-label">ОСНОВНЫХ <br>КРИТЕРИЕВ</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">8</div>
+                    <div class="stat-label">ВСПОМОГАТЕЛЬНЫХ <br>КРИТЕРИЕВ</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">9</div>
+                    <div class="stat-label">USE <br>CASES</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">6</div>
+                    <div class="stat-label">ENTERPRISE <br>ФУНКЦИЙ</div>
+                </div>
+            </div>
+
+            <div class="hero-cta">
+                <a href="#comparison" class="btn btn-primary">
+                    <span>Начать анализ</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#taskmatrix" class="btn btn-secondary">Матрица задач</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="orbit-container">
+                <div class="orbit orbit-1">
+                    <div class="orbit-item" data-ide="intellij">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg"
+                            alt="IntelliJ">
+                    </div>
+                </div>
+                <div class="orbit orbit-2">
+                    <div class="orbit-item" data-ide="vscode">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
+                            alt="VS Code">
+                    </div>
+                    <div class="orbit-item" data-ide="cursor" style="--delay: 0.5">
+                        <span class="orbit-emoji">🔮</span>
+                    </div>
+                </div>
+                <div class="orbit orbit-3">
+                    <div class="orbit-item" data-ide="antigravity">
+                        <span class="orbit-emoji">🚀</span>
+                    </div>
+                    <div class="orbit-item" data-ide="windsurf" style="--delay: 0.33">
+                        <span class="orbit-emoji">🌊</span>
+                    </div>
+                </div>
+                <div class="center-icon">
+                    <span>🧠</span>
+                    <span class="center-label">Opus 4.5</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Overview Section -->
+    <section id="overview" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Контекст</span>
+                <h2 class="section-title">Эпоха агентной разработки</h2>
+                <p class="section-desc">
+                    2025-2026 годы ознаменовали переход к "агентным" IDE, где ИИ берет на себя роль
+                    не просто подсказчика, а автономного исполнителя
+                </p>
+            </div>
+
+            <div class="context-grid">
+                <div class="context-card context-card-large">
+                    <div class="context-icon">🎯</div>
+                    <h3>Apache Superset</h3>
+                    <p>
+                        Сложная полиглотическая система (Python/Flask, TypeScript/React, SQL/Jinja2),
+                        представляющая собой один из самых трудных вызовов для ИИ из-за архитектурной
+                        гетерогенности и динамической природы кода.
+                    </p>
+                    <div class="tech-stack">
+                        <span class="tech-badge python">Python</span>
+                        <span class="tech-badge react">React</span>
+                        <span class="tech-badge sql">SQL</span>
+                        <span class="tech-badge jinja">Jinja2</span>
+                    </div>
+                </div>
+
+                <div class="context-card">
+                    <div class="context-icon">🧠</div>
+                    <h3>Claude Opus 4.5</h3>
+                    <p>
+                        Модель с расширенным мышлением (extended thinking).
+                        Контекст до 200K токенов. Стоимость: $5/$25 за млн токенов.
+                    </p>
+                </div>
+
+                <div class="context-card">
+                    <div class="context-icon">📦</div>
+                    <h3>RS.SCM Context</h3>
+                    <p>
+                        Supply Chain Management решения требуют точности данных,
+                        сложных SQL-запросов и быстрого UI-прототипирования.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Architecture Layers -->
+            <div class="architecture-section">
+                <h3 class="subsection-title">Архитектурные слои Superset</h3>
+                <div class="layers-grid">
+                    <div class="layer-card backend">
+                        <div class="layer-header">
+                            <span class="layer-icon">⚙️</span>
+                            <h4>Backend</h4>
+                        </div>
+                        <div class="layer-tech">Python / Flask / Pandas</div>
+                        <p>
+                            Flask AppBuilder с интенсивным метапрограммированием.
+                            Сложные цепочки наследования SecurityManager.
+                        </p>
+                        <div class="layer-files">
+                            <code>superset/models/core.py</code>
+                            <code>superset/security/manager.py</code>
+                        </div>
+                    </div>
+
+                    <div class="layer-card frontend">
+                        <div class="layer-header">
+                            <span class="layer-icon">🎨</span>
+                            <h4>Frontend</h4>
+                        </div>
+                        <div class="layer-tech">TypeScript / React</div>
+                        <p>
+                            Массивный монорепозиторий с десятками пакетов @superset-ui.
+                            Сложный граф Webpack зависимостей.
+                        </p>
+                        <div class="layer-files">
+                            <code>superset-frontend/</code>
+                            <code>@superset-ui/plugins</code>
+                        </div>
+                    </div>
+
+                    <div class="layer-card data">
+                        <div class="layer-header">
+                            <span class="layer-icon">🗄️</span>
+                            <h4>Data Layer</h4>
+                        </div>
+                        <div class="layer-tech">SQL + Jinja2</div>
+                        <p>
+                            SQL-запросы как шаблоны Jinja2. Конструкции
+                            <code>{{ current_username() }}</code> внутри SQL.
+                        </p>
+                        <div class="layer-files">
+                            <code>SELECT * FROM {{ table }}</code>
+                            <code>WHERE user = {{ filter }}</code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section id="comparison" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Анализ</span>
+                <h2 class="section-title">Сравнительная матрица IDE</h2>
+                <p class="section-desc">
+                    Оценка по шкале 0-10 для роли Solution Architect (Supply Chain Management)
+                </p>
+            </div>
+
+            <!-- Criteria Descriptions -->
+            <div class="criteria-descriptions" id="criteriaDescriptions">
+                <div class="criteria-header" onclick="toggleCriteriaDescriptions()">
+                    <span class="criteria-toggle">📖</span>
+                    <span>Описание критериев оценки</span>
+                    <span class="criteria-arrow">▲</span>
+                </div>
+                <div class="criteria-grid" id="criteriaGrid">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="filter-bar">
+                <div class="filter-group" style="flex: 1;">
+                    <label>Сортировка:</label>
+                    <div class="filter-chips" id="sortChips">
+                        <button class="chip active" data-sort="total">Общий балл</button>
+                        <button class="chip" data-sort="designer" style="border-color: #ffd700; color: #ffd700;">♔
+                            Concept & Prototype</button>
+                        <button class="chip" data-sort="design_metrics">Metric Design</button>
+                        <button class="chip" data-sort="visual">Visual</button>
+                        <button class="chip" data-sort="llm">AI/LLM</button>
+                        <button class="chip" data-sort="context_team">Контекст (Команда)</button>
+                        <button class="chip" data-sort="multiproject">Мультипроектность</button>
+                        <button class="chip" data-sort="frontend">Frontend (JS/React)</button>
+                        <button class="chip" data-sort="context_resume">Контекст (Завтра)</button>
+                        <button class="chip" data-sort="testing">Testing</button>
+                        <button class="chip" data-sort="backend">Backend (Python/SQL)</button>
+                        <button class="chip" data-sort="design_arch">Technical Architecture</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Comparison Cards -->
+            <div class="comparison-grid" id="comparisonGrid">
+                <!-- Cards will be populated by JavaScript -->
+            </div>
+
+            <!-- Detailed Table -->
+            <div class="table-wrapper">
+                <table class="comparison-table" id="comparisonTable">
+                    <thead>
+                        <tr>
+                            <th class="th-sticky">Характеристика</th>
+                            <th data-ide="intellij">
+                                <div class="th-content">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg"
+                                        alt="IntelliJ">
+                                    <span>IntelliJ + Junie</span>
+                                </div>
+                            </th>
+                            <th data-ide="intellij-copilot">
+                                <div class="th-content">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg"
+                                        alt="IntelliJ">
+                                    <span>IntelliJ + Copilot</span>
+                                </div>
+                            </th>
+                            <th data-ide="antigravity">
+                                <div class="th-content">
+                                    <span class="th-emoji">🚀</span>
+                                    <span>Google Antigravity</span>
+                                </div>
+                            </th>
+                            <th data-ide="vscode">
+                                <div class="th-content">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
+                                        alt="VS Code">
+                                    <span>VS Code + Roo</span>
+                                </div>
+                            </th>
+                            <th data-ide="windsurf">
+                                <div class="th-content">
+                                    <span class="th-emoji">🌊</span>
+                                    <span>Windsurf</span>
+                                </div>
+                            </th>
+                            <th data-ide="cursor">
+                                <div class="th-content">
+                                    <span class="th-emoji">🔮</span>
+                                    <span>Cursor</span>
+                                </div>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        <!-- Rows will be populated by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- IDE Details Section -->
+    <section id="details" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Детали</span>
+                <h2 class="section-title">Подробный обзор каждой IDE</h2>
+            </div>
+
+            <div class="ide-details-grid" id="ideDetails">
+                <!-- Details will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Red Flags Section -->
+    <section id="redflags" class="section section-warning">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag warning">⚠️ Внимание</span>
+                <h2 class="section-title">Красные флаги (Red Flags)</h2>
+                <p class="section-desc">
+                    Критические риски, способные заблокировать работу в корпоративном контуре Retail/SCM
+                </p>
+            </div>
+
+            <div class="redflags-grid" id="redflagsGrid">
+                <!-- Red flags will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Scenarios Section (Concept & Prototype) -->
+    <!-- Practical Application Section (Merged Scenarios & Matrix) -->
+    <section id="practical" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">�️ Практика</span>
+                <h2 class="section-title">Практическое применение</h2>
+                <p class="section-desc">
+                    Детальные сценарии и быстрая матрица выбора инструмента
+                </p>
+
+                <div class="tabs-header">
+                    <button class="tab-btn active" onclick="switchTab('scenarios')" data-tab="scenarios">
+                        📋 Сценарии использования
+                    </button>
+                    <button class="tab-btn" onclick="switchTab('matrix')" data-tab="matrix">
+                        🧩 Матрица выбора (Quick View)
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tab Content: Scenarios -->
+            <div class="tab-content active" id="workflowScenarios">
+                <div class="scenarios-grid" id="scenariosGrid">
+                    <!-- Scenarios will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Tab Content: Matrix -->
+            <div class="tab-content" id="workflowMatrix">
+                <div class="task-matrix-grid" id="taskMatrixGrid">
+                    <!-- Task matrix will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Recommendation Section -->
+    <section id="recommendation" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Итоги</span>
+                <h2 class="section-title">Рекомендации для Solution Architect</h2>
+            </div>
+
+            <div class="recommendation-grid">
+                <div class="rec-card rec-primary">
+                    <div class="rec-icon">🚀</div>
+                    <div class="rec-badge">⭐ Concept & Prototype</div>
+                    <h3>Google Antigravity</h3>
+                    <p>
+                        Для быстрого прототипирования UI и демо бизнесу. Браузерный агент верифицирует результат,
+                        артефакты (видео, скриншоты) готовы для презентации и передачи команде.
+                    </p>
+                    <div class="rec-score">
+                        <span class="score-label">C&P Score</span>
+                        <span class="score-value">67/70</span>
+                    </div>
+                </div>
+
+                <div class="rec-card rec-secondary">
+                    <div class="rec-icon">🎯</div>
+                    <div class="rec-badge">Валидация логики</div>
+                    <h3>IntelliJ IDEA</h3>
+                    <p>
+                        Для проектирования метрик и SQL/Python бизнес-логики. DataGrip проверяет запросы
+                        в реальной БД. Junie запускает тесты для уверенности в стабильности.
+                    </p>
+                    <div class="rec-score">
+                        <span class="score-label">Backend Score</span>
+                        <span class="score-value">10/10</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+
+    <!-- Compatibility Matrix Section (NEW) -->
+    <section id="compatibility" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">🔌 Enterprise</span>
+                <h2 class="section-title">Матрица совместимости</h2>
+                <p class="section-desc">
+                    Поддержка корпоративных требований: SSO, Audit, Air-Gap, Cloud провайдеры
+                </p>
+            </div>
+
+            <div class="compatibility-table-wrapper" id="compatibilityWrapper">
+                <!-- Compatibility matrix will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Prompt Examples Section (NEW) -->
+    <section id="prompts" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">💬 Промпты</span>
+                <h2 class="section-title">Примеры эффективных промптов</h2>
+                <p class="section-desc">
+                    Как сформулировать задачу "Добавить KPI Inventory Turnover Rate" для каждой IDE
+                </p>
+            </div>
+
+            <div class="prompts-grid" id="promptsGrid">
+                <!-- Prompts will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- Section removed: Merged into Practical Application -->
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">📅 Roadmap</span>
+                <h2 class="section-title">Timeline и прогноз</h2>
+                <p class="section-desc">
+                    Последние релизы, планы на будущее и риски vendor lock-in
+                </p>
+            </div>
+
+            <div class="timeline-grid" id="timelineGrid">
+                <!-- Timeline will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- User Reviews Section -->
+    <section id="reviews" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">💬 Сообщество</span>
+                <h2 class="section-title">Отзывы разработчиков</h2>
+                <p class="section-desc">
+                    Реальные мнения с Reddit, HackerNews и Twitter
+                </p>
+            </div>
+
+            <div class="reviews-grid" id="reviewsGrid">
+                <!-- Reviews will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">⚡</span>
+                    <span>IDE Selector 2026</span>
+                </div>
+                <div class="footer-meta">
+                    <span>Сравнительный анализ IDE для Apache Superset</span>
+                    <span class="separator">•</span>
+                    <span>Claude Opus 4.5 Integration</span>
+                    <span class="separator">•</span>
+                    <span class="fact-checked">Факт-чек: 30.01.2026</span>
+                </div>
+                <div class="footer-date">
+                    Последнее обновление: Январь 2026
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="enriched-data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
